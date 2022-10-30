@@ -5,7 +5,7 @@ I have played VRChat for a long time and I early on I have bumped into people wh
 All you need is a human proportioned avatar (scale can vary quite a bit) with proper fingers, and a controller that supports finger tracking.
 The maps framerate should also not drop below 20-25 otherwise there may be issues. _Note I am talking about game framerate here, not SteamVR interpolated frames!_
 
-### Is this a map only system, can this be attached to a avatar directly.
+### Is this a map only system, can this be attached to a avatar directly?
 This is something to add onto maps as it makes heavy use of Udonsharp. It may be _technically_ possible to port this work over to avatars but I wouldn't hold my breath.
 
 ### Can I download a prefab to use into my map?
