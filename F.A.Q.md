@@ -74,6 +74,7 @@ As an additional note, Patreon supporters often get additional weight in their s
 
 At this time, no Patreon is launched however. I will launch it once I start feeling satisfied with more of my work and feel like I earned it.
 
-
+### Can this be used as a translator between signing and non-signing people?
+Possibly down the line it could be done if both parties understand the grammar / word order difference. The benefits to this is it will allow more people to meet Deaf people, who in turn may become interested in learning sign language to better communicate with their new friends! I do see a risk though that people may start using this as a crutch to avoid actually learning sign language, which is not what I want to happen. This is something I believe should be discussed as a community.
 
 
