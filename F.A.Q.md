@@ -40,7 +40,7 @@ That being said, now with my school and other responsibilities clearing up, I am
 This is a machine learning based system, which means it can learn by example. I will need people to sign to this system for it to learn its vocabulary. There will also be other ways to contribute down the line. Please note for obvious reasons, I will be favoring suggestions from those who sign frequently.
 
 ### Will this ever be able to translate full sentences / account for grammar?
-No. For context English and Spanish texts are plentiful and thus there is plenty of training data available to AIs to use. Yet machine translation between written languages is notoriously bad. While on a technically this problem can possibly be overcome in the future, it is a difficult and computationally expensive task. A shader will never amount to that. That is nothing to say of any ethical concerns. In other words, this system is not and will not be a replacement for knowing sign language.
+No. For context English and Spanish texts are plentiful and thus there is plenty of training data available to AIs to use. Yet machine translation between written languages is notoriously bad. While on a technical level this problem can possibly be overcome in the future, it is a difficult and computationally expensive task. A shader will never amount to that. That is nothing to say of any ethical concerns. In other words, this system is not and will not be a replacement for knowing sign language.
 
 ### Will this be quest compatible?
 The computation workload is only ran on the user signing, and the result is a string that can be synced over the network.
