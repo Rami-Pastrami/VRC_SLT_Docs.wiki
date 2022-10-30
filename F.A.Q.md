@@ -60,7 +60,7 @@ But there are some steps / differences here:
 - This system is not being aimed at translating sign, The limitation with grammar is to be advertised clearly. This system better for learning sign vocabulary (teaching non-signing students).
 
 ### What about words / letters that cannot be done on modern VR controllers?
-Some words (and particularly letters) cannot accurately be done on controllers, generally due to the lack of supporting finger crossing. The VR Deaf community has accounted for this generally by having alternate "VR" versions of affected words and phrases. Currently the plan is to add an astrisk or not of some kind to these alternate signs to make it clear they are different than standard IRL sign language. This however is very open to discussion.
+Some words (and particularly letters) cannot accurately be done on controllers, generally due to the lack of supporting finger crossing. The VR Deaf community has accounted for this generally by having alternate "VR" versions of affected words and phrases. Currently the plan is to add an astrisk or symbol of some kind to these alternate signs to make it clear they are different than standard IRL sign language. This however is very open to discussion.
 
 ### What if this fails to work in any meaningful way?
 If so, then I will continue to document everything, why it didn't work out, etc. There will once again be people in the future who think translating ASL to English is as simple as throwing a neural network at the problem. If nothing else, I can hope that my attempt and documentation can be used as a warning for those that believe this is easy.
