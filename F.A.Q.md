@@ -81,4 +81,6 @@ There is also the more fundamental issue about the loss of information when chan
 
 In conclusion, it is *technically* possible to also use this system as a medium for signing and non-signing people to communicate, but I wouldn't call this a "translator". It is why, especially now, I am working on VRC_SLT as a new tool to teach people sign instead, but this is something I believe should be discussed as a community.
 
+### What about classifiers?
+Currently there is no support for them but I have some ideas on how to approach this and thus made space in my code. I would like to become better with ASL myself first however before truly tackling this major language component.
 
