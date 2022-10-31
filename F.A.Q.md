@@ -12,7 +12,7 @@ This is something to add onto maps as it makes heavy use of Udonsharp. It may be
 Prefabs / source will be made available once I believe the system is ready, though I plan to go through some closed testing / validation first.
 Once it is available, please do follow the following rules:
 - The disclaimer that VRC_SLT is not a replacement for knowing sign must be kept absolutely clear
-- The disclaimer that the 1-1 mapping of sign words to written language is not accurate must also be kept clear
+- The disclaimer that the 1-1 mapping of sign words to written language is not grammatically accurate must also be kept clear
 
 ### Can this come to other games? (CVR/NEOS)?
 Right now VRChat is my focus here, though once the source is released you are welcome to try!
