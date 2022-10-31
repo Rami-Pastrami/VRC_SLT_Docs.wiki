@@ -16,7 +16,9 @@ Once it is available, please do follow the following rules:
 
 ### Can this come to other games? (CVR/NEOS)?
 Right now VRChat is my focus here, though once the source is released you are welcome to try!
-That being said, it seems that both CVR and NEOS are lacking features required for this system to work. It may be better to await a possible SteamVR plugin instead that can talk to any application. Where ever you port it, please follow the rules I listed above, as well as keeping your software free.
+That being said, it seems that both CVR and NEOS are lacking features required for this system to work. It may be better to await a possible SteamVR plugin instead that can talk to any application. I am not experienced in either though so feel free to disprove me. Where ever you port it, please follow the rules I listed above, as well as:
+- keep your software free and open source
+- make an effort to keep up to date with this repository, as we try new things we may switch algorithms / methods to transcribe sign that may be more appropriate.
 
 ### How much longer till a release?
 When its done™.
