@@ -20,7 +20,7 @@ That being said, it seems that both CVR and NEOS are lacking features required f
 - keep your software free and open source
 - make an effort to keep up to date with this repository, as we try new things we may switch algorithms / methods to transcribe sign that may be more appropriate.
 
-### How much longer till a release?
+### How much longer till a public release?
 When its done™.
 Keep an eye on this repository for updates.
 
